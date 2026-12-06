@@ -1,56 +1,29 @@
-一、Harbour City Museum — Group 5 (COMP5424 Extended Reality)
+# HarbourCityMuseum
 
-Group Member:
-26107762g vensailvensail@gmail.com
-26080403g mysticaaa@163.com
-26072467g 2060787698@qq.com
-26038029g  404093576@qq.com
-26050406g 3047460236@qq.com
-26046787g huangmina23@gmail.com
+Harbour City Museum 是香港理工大学 COMP5424 Extended Reality 第五组为 Meta Quest 3 制作的海事主题 VR 博物馆。访客可以在展厅观察潜水头盔和渔船模型，拿起钓竿体验捕鱼，再进入船舱探索驾驶台。
 
-Github address: https://github.com/mysticaaa/HarbourCityMuseum_Group5
+[观看完整导览录像（MP4）](output/recordings/HarbourCityMuseum_Full_Walkthrough.mp4)
 
-An accessible VR museum experience for the Harbour City Museum, built with Unity, OpenXR, and Meta Quest 3.
+## 参观路线
 
-二、Tech Stack
+从 **First Day** 展区出发，跟随地面的蓝色波纹走向潜水头盔、钓鱼体验、渔船模型，最后依次参观四个视频展位。走进当前标记后，下一站的标记会亮起。参观时可用手柄射线指向展品，用扳机选择，也可以抓取支持交互的物件。快捷菜单提供音量调节和手柄教程重播。
 
-| Tool | Purpose |
-|------|---------|
-| Unity 2022 LTS | Game engine / VR scene |
-| Meta Quest 3 | Target headset (via Meta Horizon Link streaming) |
-| Maya | 3D model creation |
-| C# / VS Code | Scripting |
-| Git | Version control |
+## 在 Unity 中打开
 
-三、Getting Started
+1. 克隆仓库，在 Unity Hub 中选择包含 `Assets`、`Packages` 和 `ProjectSettings` 的项目根目录。
+2. 使用 **Unity 2022.3.62f3** 打开，等待资源导入和脚本编译。
+3. 打开主展厅场景，连接 Quest 3 与电脑的 Quest Link，确认 OpenXR 运行时已就绪，再进入 Play 模式。
 
-3.1 Clone the repository
-bash
-git clone https://github.com/mysticaaa/HarbourCityMuseum_Group5.git
-cd HarbourCityMuseum_Group5
-git checkout dev
+| 内容 | 位置 |
+| --- | --- |
+| 主展厅与导览起点 | [Museum_261122_1.unity](Assets/261122/Museum_261122_1.unity) |
+| 船舱 | [ShipInterior.unity](Assets/zxh_workspace/Scenes/ShipInterior.unity) |
+| XR 交互、移动与桌面测试脚本 | [vensail_workspace](Assets/vensail_workspace/) |
+| 钓鱼交互 | [FishingRod](Assets/wjy_workspace/Scripts/FishingRod/) |
+| 开发记录与技术说明 | [Docs](Docs/) |
 
-3.2 Open in Unity
-1. Open Unity Hub
-2. Click "Open Project" and select the cloned folder
-3. Wait for Unity to import assets and compile (first time may take a few minutes)
+## 团队与技术
 
+项目使用 Unity、C#、XR Interaction Toolkit 2.6.5 和 OpenXR Plugin 1.14.3。团队成员为 Wang Jingyi、Wan Yuhang、Chen Siyu、Zhou Xinhao、Huang Mina 和 Zhang Zhixing。
 
-3.3 Test with Quest 3
-1. Ensure Meta Horizon Link is running
-2. Connect Quest 3 via Link
-3. Press “Play” in Unity
-
-3.4 Running with Quest3
-Downlod the .exe file in Quest3, open it.
-
-四、Team
-
-| Member | Branch |
-|--------|--------|
-| Wang Jingyi | wjy_xr |
-| Wan Yuhang | wyh_xr |
-| Chen Siyu | csy_xr |
-| Zhou Xinhao | zxh_xr |
-| Huang Mina | hmn_xr |
-| Zhang Zhixing | zzx_xr |
+[英文贡献说明（PDF）](output/pdf/Group5_Phase4_Contribution_Confirmation_EN.pdf) · [中英双语贡献说明（PDF）](output/pdf/Group5_Phase4_Contribution_Confirmation_EN_ZH.pdf) · [原项目说明](Docs/README-original.md) · [团队仓库](https://github.com/mysticaaa/HarbourCityMuseum_Group5)

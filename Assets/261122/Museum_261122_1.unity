@@ -1385,6 +1385,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3634616286189602161, guid: 9a89ba5c40334e24cadb851dbd1204bf, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 3774694280906680468, guid: 9a89ba5c40334e24cadb851dbd1204bf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 9a89ba5c40334e24cadb851dbd1204bf, type: 3}
 --- !u!1 &214580966
 GameObject:
@@ -6425,7 +6428,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   useMuseumExhibitLayout: 1
-  pressTriggerToCast: 1
 --- !u!4 &853021873 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3601885086354317619, guid: 9acfef32bb3864e1aa7eebce32e30972, type: 3}
@@ -10911,16 +10913,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 496874954}
     - target: {fileID: 5329691700939186257, guid: a61c032ce9154d0fa74f470c4d0cc53a, type: 3}
+      propertyPath: radius
+      value: 0.86
+      objectReference: {fileID: 0}
+    - target: {fileID: 5329691700939186257, guid: a61c032ce9154d0fa74f470c4d0cc53a, type: 3}
       propertyPath: localLanding.x
       value: -1.5
       objectReference: {fileID: 0}
     - target: {fileID: 5329691700939186257, guid: a61c032ce9154d0fa74f470c4d0cc53a, type: 3}
       propertyPath: localLanding.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5329691700939186257, guid: a61c032ce9154d0fa74f470c4d0cc53a, type: 3}
-      propertyPath: radius
-      value: 0.86
       objectReference: {fileID: 0}
     - target: {fileID: 5329691700939186257, guid: a61c032ce9154d0fa74f470c4d0cc53a, type: 3}
       propertyPath: exhibitLandings.Array.data[0].aisleOffset.z
